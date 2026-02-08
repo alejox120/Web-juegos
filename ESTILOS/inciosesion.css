@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; 
+}
+/* Contenedor */
+.contenedor {
+    background-image: url(../IMAGE2.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15%;
+    margin: 0;
+    height: 100vh;
+}
+
+.logo {
+    align-self: flex-end;
+    margin-right: -15%;
+    max-width: 100%;
+}
+
+.logo img{
+    width: 1000px; /* tamaño del personaje */
+    display: block;
+}
+
+/* Tarjeta login */
+.login {
+    background-image: url(../imagenes/EXTRA.png);
+    background-size: cover;
+    width: 300px;
+    height: 400px;
+    padding: 8px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 20px rgba(242, 242, 243, 0.829);
+    text-align: center;
+}
+
+.login h2 {
+    color: rgb(249, 251, 255);
+    margin-bottom: 30px;
+}
+
+/* input */
+.login input {
+    width: 100%;
+    padding: 4px;
+    margin-bottom: 10px;
+    border: none 2px rgb(67, 110, 228);
+    border-bottom: 2px solid rgb(67, 110, 228);
+}
+
+/* Boton */
+.btn {
+    background-color: rgb(33, 98, 182);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    transition: 0.8s;
+}
+
+.btn:hover {
+    box-shadow: 1px 1px 5px rgb(67, 110, 228);
+    cursor: pointer;
+    transform: translate(1px, 1px);
+}
+
+
+
