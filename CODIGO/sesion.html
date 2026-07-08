@@ -14,15 +14,17 @@
                 <li><a href="juegos.html">Juegos</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
-        </nav>       
-        <div class="login">
+        </nav>  
+
+        <form class="login">
             <h2>Inicio de sesion</h2>
 
             <input id="correo" type="text" placeholder="Correo">
             <input id="password" type="password" placeholder="Contraseña">
             <button id="btnLogin" class="btn">Entrar</button>
             <p>¿No tienes una cuenta? <a href="registro.html">Registrate aqui</a></p>
-        </div>
+        </form>
+
         <div class="info">
             <h1>GAMEVAULT</h1>
             <h2>¡Bienvenido a nuestra biblioteca de juegos! 🎮</h2>
@@ -33,12 +35,44 @@
             <img src="../imagenes/figth-Photoroom.png" alt="Personaje del juego">
         </div>
         <div class="logo1">
-            <img src="../imagenes/logo defi.png" alt="Personaje del juego">
+            <img src="../imagenes/logo defi.png" alt="logo oficial">
         </div>
     </div>
 
     
     <script>
+
+        const formulario = document.querySelector('.login');
+        formulario.addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            validarCampos();
+        }); 
+
+        const correo = document.getElementById('correo');
+        const password = document.getElementById('password');
+
+        function validarCampos() {
+            if (correo.value === "" || password.value === "") {
+            alert("Por favor, llena todos los campos requeridos");
+            }
+            else {
+                const usuariosDB = [
+                    { correo: "admin@gamevault.com", password: "12345" },
+                    { correo: "gamer@vault.com", password: "abcde" }
+                ];
+                const usuario = usuariosDB.find(u => u.correo === correo.value && u.password === password.value);
+                if (usuario) {
+                    alert("Inicio de sesión exitoso");
+                    window.location.href = "tus_juegos.html";                   
+                } 
+                else {
+                    alert("Correo o contraseña incorrectos");
+                }
+            }
+        }
+        
+
+        
 
     </script>
 
